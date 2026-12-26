@@ -245,7 +245,18 @@ print(numpy_scores + 5)
 NumPy 배열은 더하기뿐 아니라 빼기, 곱하기, 나누기도 각 값에 적용한다.
 
 ```python
- ```
+scores = np.array([70, 85, 60])
+
+print(scores - 10)
+print(scores * 2)
+print(scores / 10)
+```
+
+```text
+[60 75 50]
+[140 170 120]
+[7.  8.5 6. ]
+```
 
 ### 3.4 1차원 배열과 2차원 배열
 
