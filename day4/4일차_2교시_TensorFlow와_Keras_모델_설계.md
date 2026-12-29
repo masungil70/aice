@@ -5,12 +5,13 @@
 ### 이번 시간 전체 흐름
 
 ~~~mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart TD
     A["입력 특성 개수 확인"] --> B["문제 유형 확인"]
     B --> C["입력층과 은닉층 설계"]
-    C --> D["출력층과 활성화 함수 선택"]
-    D --> E["Keras 코드로 모델 구성"]
-    E --> F["model.summary()로 구조 확인"]
+    C --> D["출력층과<br/>활성화 함수 선택"]
+    D --> E["Keras 코드로<br/>모델 구성"]
+    E --> F["model.summary()로<br/>구조 확인"]
 ~~~
 
 ### 학습 목표
@@ -62,6 +63,7 @@ TensorFlow는 신경망을 계산하고 학습하는 데 사용하는 딥러닝 
 `Input(shape=(8,))`에는 행 수를 넣지 않는다. 입력 특성 수만 넣는다. 예를 들어 자료가 400행이고 특성이 8개라면 `X.shape`는 `(400, 8)`이고 입력 형태는 `shape=(8,)`이다.
 
 ~~~mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart LR
     A["X: 여러 행"] --> B["한 행 선택"]
     B --> C["특성 8개"]
@@ -485,10 +487,11 @@ output (None, 4)
 입력 특성 수와 문제 유형을 확인해 층과 출력층을 구성하고, summary로 출력 형태와 파라미터 수를 읽었다.
 
 ~~~mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart TD
     A["특성 수 확인"] --> B["입력 형태 지정"]
-    B --> C["은닉층과 Dropout 구성"]
-    C --> D["문제에 맞는 출력층 선택"]
+    B --> C["은닉층과<br/>Dropout 구성"]
+    C --> D["문제에 맞는<br/>출력층 선택"]
     D --> E["summary로 구조 확인"]
 ~~~
 

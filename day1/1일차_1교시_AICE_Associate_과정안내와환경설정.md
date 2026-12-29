@@ -7,11 +7,12 @@
 이번 교육은 **데이터 분석과 전처리 기초, 머신러닝, 딥러닝을 차례로 배우고 실습한 뒤 모의고사 두 회를 푸는 5일 과정**이다. 1~2일차에는 데이터 분석과 전처리를 배우고, 2일차 6교시에는 자동차 데이터로 전처리 전체 과정을 연습한다. 3일차에는 머신러닝을 배우고 회귀·분류 실습을 하며, 4일차에는 딥러닝을 배운 뒤 회귀와 이진·다중 분류 모델을 실습한다. 5일차에는 회귀 모의고사와 다중 분류 모의고사를 차례로 푼다.
 
 ```mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart TD
-    A[1일차 현재: AICE와 Python 환경] --> B[1~2일차: 데이터 분석과 전처리]
-    B --> C[3일차: 머신러닝 개념과 실습]
-    C --> D[4일차: 딥러닝 개념과 실습]
-    D --> E[5일차: 모의고사 2회와 시험 준비]
+    A["1일차 현재:<br/>AICE와 Python 환경"] --> B["1~2일차:<br/>데이터 분석과 전처리"]
+    B --> C["3일차:<br/>머신러닝 개념과 실습"]
+    C --> D["4일차:<br/>딥러닝 개념과 실습"]
+    D --> E["5일차:<br/>모의고사 2회와<br/>시험 준비"]
 ```
 
 | 일자 | 차시별 학습 내용 |
@@ -34,11 +35,12 @@ flowchart TD
 ### 학습 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart TD
-    A[AICE Associate와 교육 목표 확인] --> B[Python 설치와 가상환경 준비]
-    B --> C[Jupyter Notebook 설치와 실행]
-    C --> D[Code·Markdown 셀 실행]
-    D --> E[노트북 저장과 다음 수업 확인]
+    A["AICE Associate와<br/>교육 목표 확인"] --> B["Python 설치와<br/>가상환경 준비"]
+    B --> C["Jupyter Notebook<br/>설치와 실행"]
+    C --> D["Code·Markdown<br/>셀 실행"]
+    D --> E["노트북 저장과<br/>다음 수업 확인"]
 ```
 
 이번 시간에는 시험과 도구를 준비한다. Python 문법은 2교시, Pandas와 데이터 분석은 3교시부터 배운다.
@@ -226,10 +228,11 @@ print(10 + 5)
 오늘은 자격과 학습 환경을 확인하고, Python 가상환경과 Jupyter Notebook을 준비했다.
 
 ~~~mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart TD
-    A["AICE 과정과 목표 확인"] --> B["Python 설치와 가상환경 준비"]
-    B --> C["Jupyter Notebook 실행"]
-    C --> D["Code·Markdown 셀 사용"]
+    A["AICE 과정과<br/>목표 확인"] --> B["Python 설치와<br/>가상환경 준비"]
+    B --> C["Jupyter<br/>Notebook 실행"]
+    C --> D["Code·Markdown<br/>셀 사용"]
     D --> E["노트북 저장과 종료"]
 ~~~
 

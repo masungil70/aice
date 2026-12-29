@@ -5,12 +5,13 @@
 ### 학습 흐름
 
 ~~~mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart TD
-    A[Series와 DataFrame 이해] --> B[CSV 파일 읽기]
-    B --> C[데이터 구조 살펴보기]
-    C --> D[인덱스 이해와 행·열 선택하기]
-    D --> E[조건에 맞는 행 찾기]
-    E --> F[필요한 기본 정리와 실습]
+    A["Series와<br/>DataFrame 이해"] --> B["CSV 파일 읽기"]
+    B --> C["데이터 구조 살펴보기"]
+    C --> D["인덱스 이해와<br/>행·열 선택하기"]
+    D --> E["조건에 맞는 행 찾기"]
+    E --> F["필요한 기본 정리와<br/>실습"]
 ~~~
 
 ### 학습 목표
@@ -86,10 +87,11 @@ display(student_df)
 한 컬럼을 꺼내면 DataFrame 전체 표에서 Series 하나가 나온다.
 
 ~~~mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart LR
-    A["DataFrame: 여러 컬럼의 표"] --> B["name 컬럼"]
+    A["DataFrame:<br/>여러 컬럼의 표"] --> B["name 컬럼"]
     A --> C["score 컬럼"]
-    C --> D["Series: 컬럼 하나"]
+    C --> D["Series:<br/>컬럼 하나"]
 ~~~
 
 ### 2.3 한 컬럼 선택 결과 비교
@@ -148,10 +150,11 @@ titanic_source.to_csv("./data/titanic.csv", index=False)
 파일을 읽는 순서는 다음과 같다.
 
 ~~~mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart LR
-    A["titanic.csv 파일"] --> B["pd.read_csv()"]
+    A["titanic.csv<br/>파일"] --> B["pd.read_csv()"]
     B --> C["DataFrame"]
-    C --> D["head(), info()로 확인"]
+    C --> D["head(),<br/>info()로 확인"]
 ~~~
 
 ~~~python
@@ -220,6 +223,7 @@ print(titanic.shape)
 결과가 (891, 15)처럼 나오면 행이 891개, 컬럼이 15개라는 뜻이다. 실제 결과는 사용하는 CSV 파일에 따라 다를 수 있다.
 
 ~~~mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart LR
     A["shape 결과"] --> B["(행 수, 열 수)"]
     B --> C["(891, 15)"]
@@ -410,6 +414,7 @@ print(language_scores)
 행과 열을 선택할 때 기준이 이름인지 위치 번호인지 먼저 확인한다.
 
 ~~~mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart TD
     A["행·열 선택 기준은?"] --> B["인덱스·컬럼 이름"]
     A --> C["행·열 위치 번호"]
@@ -479,11 +484,12 @@ print(scores_df.iloc[0:3, 1:3])
 조건을 대괄호 안에 넣으면 조건이 참인 행만 선택한다. Pandas는 각 행에서 조건을 확인하고, 참인 행을 새 결과에 남긴다.
 
 ~~~mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart LR
-    A["전체 DataFrame"] --> B["각 행에서 조건 확인"]
+    A["전체 DataFrame"] --> B["각 행에서<br/>조건 확인"]
     B --> C["True인 행 유지"]
-    B --> D["False인 행 제외"]
-    C --> E["조건에 맞는 DataFrame"]
+    B --> D["False인<br/>행 제외"]
+    C --> E["조건에 맞는<br/>DataFrame"]
 ~~~
 
 조건은 비교 연산자로 만든다.

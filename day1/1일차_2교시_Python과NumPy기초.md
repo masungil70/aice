@@ -5,12 +5,13 @@
 ### 학습 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart TD
-    A[Python의 값과 자료 구조] --> B[조건문·반복문·함수]
-    B --> C[인덱싱·슬라이싱]
-    C --> D[NumPy 배열 만들기와 구조 확인]
-    D --> E[계산·통계·조건에 맞는 값 선택]
-    E --> F[배열 모양 바꾸기와 종합 실습]
+    A["Python의 값과<br/>자료 구조"] --> B["조건문·반복문·함수"]
+    B --> C["인덱싱·슬라이싱"]
+    C --> D["NumPy 배열<br/>만들기와 구조 확인"]
+    D --> E["계산·통계·조건에<br/>맞는 값 선택"]
+    E --> F["배열 모양 바꾸기와<br/>종합 실습"]
 ```
 
 ### 학습 목표
@@ -620,11 +621,12 @@ print("표준편차:", np.std(scores))
 Python의 기본 자료 구조와 NumPy 배열을 사용해 값을 만들고 계산했다. 배열 모양과 axis를 확인하고 조건 선택과 모양 변경을 연습했다.
 
 ~~~mermaid
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}, "themeCSS": ".nodeLabel p {padding: 0 8px} foreignObject {overflow: visible}"}}%%
 flowchart TD
-    A["Python 값과 자료 구조"] --> B["조건문·반복문·함수"]
-    B --> C["NumPy 배열 생성과 계산"]
+    A["Python 값과<br/>자료 구조"] --> B["조건문·반복문·함수"]
+    B --> C["NumPy 배열<br/>생성과 계산"]
     C --> D["차원·shape·axis 확인"]
-    D --> E["조건 선택과 배열 모양 변경"]
+    D --> E["조건 선택과<br/>배열 모양 변경"]
 ~~~
 
 ## 7. 다음 차시와 연결
